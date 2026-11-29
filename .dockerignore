@@ -1,0 +1,8 @@
+data/
+out/
+.git
+.gitignore
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
